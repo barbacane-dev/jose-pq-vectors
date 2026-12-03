@@ -1,0 +1,14 @@
+[package]
+name = "jose-pq-vectors-jsonwebtoken"
+version = "0.0.0"
+edition = "2021"
+publish = false
+
+# jsonwebtoken with ML-DSA: https://github.com/Keats/jsonwebtoken/pull/535
+[dependencies]
+jsonwebtoken = { git = "https://github.com/PhilSchmieder/jsonwebtoken", rev = "3157ae56bfe0a7f0c5182404aac947cf8c4f0d0f", default-features = false }
+serde_json = "1"
+
+[features]
+aws_lc_rs = ["jsonwebtoken/aws_lc_rs"]
+rust_crypto = ["jsonwebtoken/rust_crypto"]

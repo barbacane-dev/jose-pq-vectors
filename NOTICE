@@ -1,0 +1,11 @@
+The examples in generate/rfc9964-a1, and the vectors built from them (the tests
+whose id contains "rfc9964-"), are reproduced from RFC 9964, "ML-DSA for JSON
+Object Signing and Encryption (JOSE) and CBOR Object Signing and Encryption
+(COSE)", M. Prorock and O. Steele, May 2026.
+
+Copyright (c) 2026 IETF Trust and the persons identified as the document
+authors. All rights reserved. Their use is subject to the IETF Trust's Legal
+Provisions Relating to IETF Documents (https://trustee.ietf.org/license-info).
+
+Everything else in this repository is dedicated to the public domain under
+CC0 1.0 (LICENSE).
